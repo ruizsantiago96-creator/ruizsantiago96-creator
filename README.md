@@ -1,27 +1,185 @@
-# 💫 About Me:
-Hi there, I'm Lourdes! 👋<br> 💻 Frontend & Junior Developer | Computer Systems Engineering Student<br><br>Welcome to my GitHub profile! I'm passionate about building clean, responsive web interfaces, designing smooth user experiences, and continuously sharpening my dev skills.<br><br> 🔭 Currently working on: Frontend layouts, interactive web interfaces, and web applications.<br>🌱 Currently learning:Modern JavaScript workflows, UI/UX best practices, and frontend tooling.<br>⚡ Fun fact: When I'm not tweaking CSS grids or writing scripts, you can find me customizing simulation worlds!
 
+<!-- ═══════════ HEADER ═══════════ -->
 
-## 🌐 Socials:
+<div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:322440,100:9673C9&height=220&section=header&text=Lourdes&fontSize=75&fontColor=E9D5FF&animation=fadeIn&fontAlignY=38&desc=Computer%20Systems%20Engineering%20Student&descAlignY=60&descSize=17"/>
 
-# 💻 Tech Stack:
-![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=for-the-badge&logo=riotgames&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Ubisoft](https://img.shields.io/badge/Ubisoft-%23F5F5F5.svg?style=for-the-badge&logo=Ubisoft&logoColor=black) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=ruizsantiago96-creator&theme=cobalt&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=ruizsantiago96-creator&theme=cobalt&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=ruizsantiago96-creator&theme=cobalt&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+<img src="https://media1.tenor.com/m/rM_Py1aqe5kAAAAd/nekoatsume-cat.gif" width="230" alt="Black and white cats"/>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=ruizsantiago96-creator&theme=transparent&no-frame=false&no-bg=true&margin-w=4)
+<br>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
+<a href="https://github.com/ruizsantiago96-creator">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=C4B5FD&center=true&vCenter=true&width=700&lines=Hello+World!+I'm+Lourdes;Computer+Systems+Engineering+Student;Junior+Software+Developer;Frontend+%7C+Databases+%7C+Technology;Powered+by+code+and+cats" alt="Typing animation"/>
+</a>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=ruizsantiago96-creator&limit=5&theme=rose&combine_all_yearly_contributions=true)
+<br>
+
+![Profile Views](https://komarev.com/ghpvc/?username=ruizsantiago96-creator&color=9673C9&style=flat-square&label=PROFILE+VIEWS)
+
+<sub>✦ CODE · CATS · CREATIVITY ✦</sub>
+
+</div>
+
+<!-- ═══════════ ABOUT ME ═══════════ -->
+
+## ☾ About Me
+
+Hi there! I'm **Lourdes**, a Computer Systems Engineering student and junior developer from Mexico.
+
+I'm passionate about technology, software development, designing responsive interfaces and understanding how systems work behind the scenes.
+
+- 🔭 Currently working on web applications and software development projects.
+- 🌱 Learning software architecture, modern JavaScript and application security.
+- 💻 Interested in frontend development, databases and containerization.
+- ✧ Exploring the intersection of technology and creativity.
+- 🐈‍⬛ Fun fact: I love cats, video games and customizing simulation worlds.
+- 🎮 Outside of coding, you'll probably find me playing The Sims.
+
+<div align="center">
+
+*Writing code, learning new things and being supervised by cats.*
+
+</div>
+
+<!-- ═══════════ SOCIALS ═══════════ -->
+
+## ✧ Connect with me
+
+[![GitHub](https://img.shields.io/badge/GitHub-211B2E?style=for-the-badge&logo=github&logoColor=D8B4FE)](https://github.com/ruizsantiago96-creator)
+
+<!-- ═══════════ TECH STACK ═══════════ -->
+
+## ☾ Tech Stack
+
+### Languages & Frontend
+
+![HTML5](https://img.shields.io/badge/HTML5-211B2E?style=for-the-badge&logo=html5&logoColor=D8B4FE)
+![CSS3](https://img.shields.io/badge/CSS3-211B2E?style=for-the-badge&logo=css&logoColor=D8B4FE)
+![JavaScript](https://img.shields.io/badge/JavaScript-211B2E?style=for-the-badge&logo=javascript&logoColor=D8B4FE)
+![PHP](https://img.shields.io/badge/PHP-211B2E?style=for-the-badge&logo=php&logoColor=D8B4FE)
+![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-211B2E?style=for-the-badge&logo=tailwindcss&logoColor=D8B4FE)
+
+### Databases
+
+![MySQL](https://img.shields.io/badge/MySQL-211B2E?style=for-the-badge&logo=mysql&logoColor=D8B4FE)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-211B2E?style=for-the-badge&logo=postgresql&logoColor=D8B4FE)
+![MongoDB](https://img.shields.io/badge/MongoDB-211B2E?style=for-the-badge&logo=mongodb&logoColor=D8B4FE)
+![SQLite](https://img.shields.io/badge/SQLite-211B2E?style=for-the-badge&logo=sqlite&logoColor=D8B4FE)
+
+### Development Tools
+
+![Git](https://img.shields.io/badge/Git-211B2E?style=for-the-badge&logo=git&logoColor=D8B4FE)
+![GitHub](https://img.shields.io/badge/GitHub-211B2E?style=for-the-badge&logo=github&logoColor=D8B4FE)
+![Docker](https://img.shields.io/badge/Docker-211B2E?style=for-the-badge&logo=docker&logoColor=D8B4FE)
+![PowerShell](https://img.shields.io/badge/PowerShell-211B2E?style=for-the-badge&logo=powershell&logoColor=D8B4FE)
+![Windows Terminal](https://img.shields.io/badge/Windows_Terminal-211B2E?style=for-the-badge&logo=windowsterminal&logoColor=D8B4FE)
+![Prettier](https://img.shields.io/badge/Prettier-211B2E?style=for-the-badge&logo=prettier&logoColor=D8B4FE)
+![DBeaver](https://img.shields.io/badge/DBeaver-211B2E?style=for-the-badge&logo=dbeaver&logoColor=D8B4FE)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-211B2E?style=for-the-badge&logo=githubactions&logoColor=D8B4FE)
+
+### Design & Creative Tools
+
+![Canva](https://img.shields.io/badge/Canva-211B2E?style=for-the-badge&logo=canva&logoColor=D8B4FE)
+![Adobe](https://img.shields.io/badge/Adobe-211B2E?style=for-the-badge&logo=adobe&logoColor=D8B4FE)
+![Unity](https://img.shields.io/badge/Unity-211B2E?style=for-the-badge&logo=unity&logoColor=D8B4FE)
+
+<!-- ═══════════ GITHUB STATS ═══════════ -->
+
+## ✧ GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.shion.dev/api?username=ruizsantiago96-creator&show_icons=true&include_all_commits=true&count_private=false&hide_border=true&bg_color=0D1117&title_color=D8B4FE&icon_color=C4B5FD&text_color=E2D9F3&ring_color=9673C9"/>
+
+<img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ruizsantiago96-creator&layout=compact&hide_border=true&bg_color=0D1117&title_color=D8B4FE&text_color=E2D9F3&langs_count=8"/>
+
+</div>
+
+<!-- ═══════════ STREAK ═══════════ -->
+
+## ☾ Contribution Streak
+
+<div align="center">
+
+<img width="75%" src="https://streak-stats.demolab.com/?user=ruizsantiago96-creator&hide_border=true&background=0D1117&ring=9673C9&fire=D8B4FE&currStreakLabel=D8B4FE&sideLabels=C4B5FD&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9484AD"/>
+
+</div>
+
+<!-- ═══════════ ACTIVITY GRAPH ═══════════ -->
+
+## ✧ Contribution Activity
+
+<div align="center">
+
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=ruizsantiago96-creator&bg_color=0D1117&color=D8B4FE&line=9673C9&point=FFFFFF&area=true&area_color=9673C9&hide_border=true&custom_title=My%20Coding%20Journey"/>
+
+</div>
+
+<!-- ═══════════ TROPHIES ═══════════ -->
+
+## ☾ GitHub Achievements
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=ruizsantiago96-creator&theme=dracula&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=4"/>
+
+</div>
+
+<!-- ═══════════ TOP REPOSITORIES ═══════════ -->
+
+## ✧ Top Contributed Repositories
+
+<div align="center">
+
+<img width="75%" src="https://github-contributor-stats.vercel.app/api?username=ruizsantiago96-creator&limit=5&theme=tokyonight&combine_all_yearly_contributions=true"/>
+
+<br>
+
+[![Explore Repositories](https://img.shields.io/badge/Explore_my_repositories-211B2E?style=for-the-badge&logo=github&logoColor=D8B4FE)](https://github.com/ruizsantiago96-creator?tab=repositories)
+
+</div>
+
+<!-- ═══════════ PERSONAL INTERESTS ═══════════ -->
+
+## ☾ Beyond the Code
+
+<div align="center">
+
+*Sometimes a developer, sometimes a gamer, always a cat person.*
+
+![Steam](https://img.shields.io/badge/Steam-211B2E?style=for-the-badge&logo=steam&logoColor=D8B4FE)
+![Xbox](https://img.shields.io/badge/Xbox-211B2E?style=for-the-badge&logo=xbox&logoColor=D8B4FE)
+![Riot Games](https://img.shields.io/badge/Riot_Games-211B2E?style=for-the-badge&logo=riotgames&logoColor=D8B4FE)
+![Ubisoft](https://img.shields.io/badge/Ubisoft-211B2E?style=for-the-badge&logo=ubisoft&logoColor=D8B4FE)
+![Meta](https://img.shields.io/badge/Meta-211B2E?style=for-the-badge&logo=meta&logoColor=D8B4FE)
+
+</div>
+
+<!-- ═══════════ DEV QUOTE ═══════════ -->
+
+## ✧ A Little Developer Wisdom
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+
+</div>
+
+<!-- ═══════════ FOOTER ═══════════ -->
+
+<div align="center">
 
 ---
-[![](https://komarev.com/ghpvc/?username=ruizsantiago96-creator&icon=0&color=5)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 🐈‍⬛　✦　🤍
+
+*May your code compile and your cats behave.*
+
+<sub>Always learning. Always building. Always curious.</sub>
+
+<br><br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:322440,100:9673C9&height=120&section=footer"/>
+
+</div>
