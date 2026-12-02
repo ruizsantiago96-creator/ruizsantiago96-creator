@@ -44,9 +44,13 @@ I'm passionate about technology, software development, designing responsive inte
 
 <!-- ═══════════ SOCIALS ═══════════ -->
 
-## ✧ Connect with me
+## ✧ Connect with Me
+
+<div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-211B2E?style=for-the-badge&logo=github&logoColor=D8B4FE)](https://github.com/ruizsantiago96-creator)
+
+</div>
 
 <!-- ═══════════ TECH STACK ═══════════ -->
 
@@ -90,19 +94,19 @@ I'm passionate about technology, software development, designing responsive inte
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.shion.dev/api?username=ruizsantiago96-creator&show_icons=true&include_all_commits=true&count_private=false&hide_border=true&bg_color=0D1117&title_color=D8B4FE&icon_color=C4B5FD&text_color=E2D9F3&ring_color=9673C9"/>
+<img width="49%" src="https://github-readme-stats.shion.dev/api?username=ruizsantiago96-creator&show_icons=true&include_all_commits=true&count_private=false&hide_border=true&bg_color=0D1117&title_color=D8B4FE&icon_color=C4B5FD&text_color=E2D9F3&ring_color=9673C9" alt="GitHub statistics"/>
 
-<img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ruizsantiago96-creator&layout=compact&hide_border=true&bg_color=0D1117&title_color=D8B4FE&text_color=E2D9F3&langs_count=8"/>
+<img width="49%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=ruizsantiago96-creator&layout=compact&hide_border=true&bg_color=0D1117&title_color=D8B4FE&text_color=E2D9F3&langs_count=8" alt="Most used languages"/>
 
 </div>
 
-<!-- ═══════════ STREAK ═══════════ -->
+<!-- ═══════════ CONTRIBUTION STREAK ═══════════ -->
 
 ## ☾ Contribution Streak
 
 <div align="center">
 
-<img width="75%" src="https://streak-stats.demolab.com/?user=ruizsantiago96-creator&hide_border=true&background=0D1117&ring=9673C9&fire=D8B4FE&currStreakLabel=D8B4FE&sideLabels=C4B5FD&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9484AD"/>
+<img width="75%" src="https://streak-stats.demolab.com/?user=ruizsantiago96-creator&hide_border=true&background=0D1117&ring=9673C9&fire=D8B4FE&currStreakLabel=D8B4FE&sideLabels=C4B5FD&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9484AD" alt="GitHub contribution streak"/>
 
 </div>
 
@@ -112,35 +116,51 @@ I'm passionate about technology, software development, designing responsive inte
 
 <div align="center">
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=ruizsantiago96-creator&bg_color=0D1117&color=D8B4FE&line=9673C9&point=FFFFFF&area=true&area_color=9673C9&hide_border=true&custom_title=My%20Coding%20Journey"/>
+<img width="98%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=ruizsantiago96-creator&bg_color=0D1117&color=D8B4FE&line=9673C9&point=FFFFFF&area=true&hide_border=true&custom_title=My%20Coding%20Journey" alt="GitHub contribution activity graph"/>
+
+<br>
+
+[![Contribution History](https://img.shields.io/badge/View_contribution_history-211B2E?style=for-the-badge&logo=github&logoColor=D8B4FE)](https://github.com/ruizsantiago96-creator)
 
 </div>
 
-<!-- ═══════════ TROPHIES ═══════════ -->
+<!-- ═══════════ ACHIEVEMENTS ═══════════ -->
 
 ## ☾ GitHub Achievements
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=ruizsantiago96-creator&theme=dracula&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=4"/>
+<img width="95%" src="https://github-profile-trophy-orcin-eta.vercel.app/?username=ruizsantiago96-creator&theme=dracula&no-frame=true&no-bg=true&margin-w=10&margin-h=10&column=4" alt="GitHub trophies"/>
+
+<br>
+
+[![Achievements](https://img.shields.io/badge/View_my_achievements-211B2E?style=for-the-badge&logo=github&logoColor=D8B4FE)](https://github.com/ruizsantiago96-creator?tab=achievements)
 
 </div>
 
-<!-- ═══════════ TOP REPOSITORIES ═══════════ -->
+<!-- ═══════════ REPOSITORIES ═══════════ -->
 
-## ✧ Top Contributed Repositories
+## ✧ My Repositories
 
 <div align="center">
 
-<img width="75%" src="https://github-contributor-stats.vercel.app/api?username=ruizsantiago96-creator&limit=5&theme=tokyonight&combine_all_yearly_contributions=true"/>
+*Every repository is another step in my journey as a developer.*
 
 <br>
+
+![Repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fruizsantiago96-creator&query=%24.public_repos&label=Public%20Repositories&style=for-the-badge&color=9673C9&labelColor=211B2E&logo=github&logoColor=D8B4FE)
+
+![Followers](https://img.shields.io/github/followers/ruizsantiago96-creator?style=for-the-badge&color=9673C9&labelColor=211B2E&logo=github&logoColor=D8B4FE)
+
+![Stars](https://img.shields.io/github/stars/ruizsantiago96-creator?style=for-the-badge&color=9673C9&labelColor=211B2E&logo=github&logoColor=D8B4FE)
+
+<br><br>
 
 [![Explore Repositories](https://img.shields.io/badge/Explore_my_repositories-211B2E?style=for-the-badge&logo=github&logoColor=D8B4FE)](https://github.com/ruizsantiago96-creator?tab=repositories)
 
 </div>
 
-<!-- ═══════════ PERSONAL INTERESTS ═══════════ -->
+<!-- ═══════════ BEYOND THE CODE ═══════════ -->
 
 ## ☾ Beyond the Code
 
@@ -156,27 +176,29 @@ I'm passionate about technology, software development, designing responsive inte
 
 </div>
 
-<!-- ═══════════ DEV QUOTE ═══════════ -->
+<!-- ═══════════ DEVELOPER QUOTE ═══════════ -->
 
 ## ✧ A Little Developer Wisdom
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"/>
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer quote"/>
 
 </div>
 
-<!-- ═══════════ FOOTER ═══════════ -->
+<!-- ═══════════ CAT FOOTER ═══════════ -->
 
 <div align="center">
 
 ---
 
-### 🐈‍⬛　✦　🤍
+### 🐈‍⬛　☾　✦　🐈
 
-*May your code compile and your cats behave.*
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=3500&pause=1500&color=C4B5FD&center=true&vCenter=true&width=600&lines=May+your+code+compile+and+your+cats+behave.;Always+learning.+Always+building.;Thanks+for+visiting+my+little+corner+of+GitHub!" alt="Animated farewell"/>
 
-<sub>Always learning. Always building. Always curious.</sub>
+<br>
+
+<sub>Made with curiosity, creativity and a little bit of cat hair.</sub>
 
 <br><br>
 
